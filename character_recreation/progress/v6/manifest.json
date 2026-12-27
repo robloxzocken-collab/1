@@ -1,0 +1,103 @@
+{
+  "blender_version": "4.2.23 LTS",
+  "mpfb2_version": "2.0.18",
+  "mpfb2_commit": "30c159e4632ce72a6c0c6ec9650987cf432608cc",
+  "hair_generator": "Humanoit Hair Studio authorHair",
+  "humanoit_locks": 84,
+  "humanoit_curves": 10000,
+  "body_vertices": 19158,
+  "body_shape_keys": 36,
+  "loaded_targets": [
+    {
+      "name": "head-round",
+      "value": 0.2
+    },
+    {
+      "name": "head-scale-horiz-incr",
+      "value": 0.25
+    },
+    {
+      "name": "head-scale-vert-incr",
+      "value": 0.1
+    },
+    {
+      "name": "chin-width-decr",
+      "value": 0.2
+    },
+    {
+      "name": "chin-height-decr",
+      "value": 0.12
+    },
+    {
+      "name": "l-eye-scale-incr",
+      "value": 0.1
+    },
+    {
+      "name": "r-eye-scale-incr",
+      "value": 0.1
+    },
+    {
+      "name": "nose-scale-horiz-decr",
+      "value": 0.36
+    },
+    {
+      "name": "nose-scale-depth-decr",
+      "value": 0.32
+    },
+    {
+      "name": "mouth-scale-horiz-decr",
+      "value": 0.18
+    },
+    {
+      "name": "mouth-scale-vert-decr",
+      "value": 0.12
+    },
+    {
+      "name": "measure-waist-circ-decr",
+      "value": 0.2
+    },
+    {
+      "name": "measure-hips-circ-incr",
+      "value": 0.1
+    },
+    {
+      "name": "upperlegs-height-incr",
+      "value": 0.15
+    },
+    {
+      "name": "lowerlegs-height-incr",
+      "value": 0.1
+    }
+  ],
+  "objects": 38,
+  "mesh_objects": 29,
+  "render": "render.png",
+  "portrait": "portrait.png",
+  "blend_file": "character.blend",
+  "samples": 24,
+  "resolution": 900,
+  "eye_landmarks": {
+    "L": [
+      0.03023216873407364,
+      -0.11175574362277985,
+      1.564661979675293
+    ],
+    "R": [
+      -0.03023216873407364,
+      -0.11175574362277985,
+      1.564661979675293
+    ]
+  },
+  "head_bounds": [
+    [
+      -0.08997822552919388,
+      -0.15534073114395142,
+      1.4646838903427124
+    ],
+    [
+      0.08997822552919388,
+      0.04533933475613594,
+      1.6726020574569702
+    ]
+  ]
+}

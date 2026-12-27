@@ -1,0 +1,171 @@
+Blender 4.2.23 LTS (hash d0cbe84903e8 built 2026-07-21 01:31:03)
+OBJ import of 'base.obj' took 17.32 ms
+Info: Total files 0 | Changed 0 | Failed 0
+Fra:1 Mem:57.38M (Peak 59.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Anime_Body_MPFB2
+Fra:1 Mem:57.69M (Peak 59.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_upper_lash
+Fra:1 Mem:58.34M (Peak 59.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_white
+Fra:1 Mem:58.55M (Peak 59.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_iris_ring
+Fra:1 Mem:58.56M (Peak 59.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_iris
+Fra:1 Mem:58.72M (Peak 59.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_eyebrow
+Fra:1 Mem:58.75M (Peak 59.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_highlight_large
+Fra:1 Mem:58.81M (Peak 59.11M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_highlight_small
+Fra:1 Mem:58.81M (Peak 59.11M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_white
+Fra:1 Mem:58.81M (Peak 59.11M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_iris_ring
+Fra:1 Mem:58.81M (Peak 59.11M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_iris
+Fra:1 Mem:59.11M (Peak 59.11M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_eyebrow
+Fra:1 Mem:59.14M (Peak 59.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_pupil
+Fra:1 Mem:59.09M (Peak 59.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_highlight_large
+Fra:1 Mem:59.09M (Peak 59.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_highlight_small
+Fra:1 Mem:59.09M (Peak 59.14M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hair_fitted_cap
+Fra:1 Mem:59.43M (Peak 59.43M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hair_Humanoit_authored_strands
+Fra:1 Mem:62.11M (Peak 62.11M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stage_blue_backdrop
+Fra:1 Mem:62.15M (Peak 62.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stage_sand_ground
+Fra:1 Mem:62.12M (Peak 62.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_tail_1
+Fra:1 Mem:62.12M (Peak 62.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_tail_-1
+Fra:1 Mem:62.12M (Peak 62.15M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_knot
+Fra:1 Mem:62.26M (Peak 62.26M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_loop_1
+Fra:1 Mem:62.29M (Peak 62.29M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_white_lower_trim
+Fra:1 Mem:62.32M (Peak 62.32M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_loop_-1
+Fra:1 Mem:62.37M (Peak 62.37M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_blue_waistband
+Fra:1 Mem:62.40M (Peak 62.40M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_white_pleated_skirt
+Fra:1 Mem:63.00M (Peak 63.00M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_white_jagged_upper_trim
+Fra:1 Mem:63.17M (Peak 63.17M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_blue_strap_-1
+Fra:1 Mem:70.68M (Peak 70.68M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_blue_strap_1
+Fra:1 Mem:82.05M (Peak 85.71M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:67.75M (Peak 85.71M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:67.75M (Peak 85.71M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:67.75M (Peak 85.71M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:67.75M (Peak 85.71M) | Time:00:00.04 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:67.85M (Peak 85.71M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:67.85M (Peak 85.71M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:67.85M (Peak 85.71M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:67.85M (Peak 85.71M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:72.11M (Peak 85.71M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.05 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.05 | Mem:8.54M, Peak:8.54M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.09 | Mem:16.94M, Peak:25.47M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.09 | Mem:16.94M, Peak:25.47M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:16.94M, Peak:25.47M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:30.43M, Peak:30.43M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:30.43M, Peak:30.43M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.09 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.09 | Mem:30.35M, Peak:30.44M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.09 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.09 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.09 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.09 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:163.83M (Peak 163.83M) | Time:00:00.54 | Remaining:00:10.18 | Mem:108.72M, Peak:108.72M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:196.79M (Peak 246.24M) | Time:00:17.36 | Mem:108.72M, Peak:108.72M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:196.79M (Peak 246.24M) | Time:00:17.36 | Mem:108.72M, Peak:108.72M | Scene, ViewLayer | Finished
+Saved: '/tmp/character-output/render.png'
+Time: 00:17.48 (Saving: 00:00.10)
+
+Fra:1 Mem:67.71M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Anime_Body_MPFB2
+Fra:1 Mem:68.01M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_upper_lash
+Fra:1 Mem:68.02M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_iris
+Fra:1 Mem:68.05M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_pupil
+Fra:1 Mem:68.05M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_highlight_large
+Fra:1 Mem:68.69M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_highlight_small
+Fra:1 Mem:68.90M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_L_eyebrow
+Fra:1 Mem:69.08M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_upper_lash
+Fra:1 Mem:69.17M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_white
+Fra:1 Mem:69.17M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_eyebrow
+Fra:1 Mem:69.20M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_iris
+Fra:1 Mem:69.20M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_pupil
+Fra:1 Mem:69.20M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_highlight_large
+Fra:1 Mem:69.21M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Eye_R_highlight_small
+Fra:1 Mem:69.41M (Peak 69.53M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hair_fitted_cap
+Fra:1 Mem:69.64M (Peak 69.64M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hair_Humanoit_authored_strands
+Fra:1 Mem:69.68M (Peak 69.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stage_blue_backdrop
+Fra:1 Mem:69.68M (Peak 69.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Stage_sand_ground
+Fra:1 Mem:69.67M (Peak 69.68M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_tail_1
+Fra:1 Mem:69.69M (Peak 69.69M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_tail_-1
+Fra:1 Mem:69.69M (Peak 69.69M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_knot
+Fra:1 Mem:69.72M (Peak 69.72M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_loop_1
+Fra:1 Mem:69.74M (Peak 69.74M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_bow_loop_-1
+Fra:1 Mem:73.42M (Peak 73.42M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_blue_waistband
+Fra:1 Mem:73.49M (Peak 73.49M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_white_pleated_skirt
+Fra:1 Mem:76.34M (Peak 76.34M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_blue_top
+Fra:1 Mem:78.15M (Peak 78.15M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_white_lower_trim
+Fra:1 Mem:78.19M (Peak 78.19M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_white_jagged_upper_trim
+Fra:1 Mem:78.38M (Peak 78.38M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_blue_strap_1
+Fra:1 Mem:78.38M (Peak 78.38M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Outfit_blue_strap_-1
+Fra:1 Mem:82.05M (Peak 85.71M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:67.75M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:67.75M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:67.75M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:67.75M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:67.84M (Peak 85.71M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:67.85M (Peak 85.71M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:67.85M (Peak 85.71M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:67.85M (Peak 85.71M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:67.85M (Peak 85.71M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:72.11M (Peak 85.71M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.03 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.03 | Mem:8.54M, Peak:8.54M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.07 | Mem:16.94M, Peak:25.47M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:72.12M (Peak 85.71M) | Time:00:00.07 | Mem:16.94M, Peak:25.47M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.07 | Mem:16.94M, Peak:25.47M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.07 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.07 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.07 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.07 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.07 | Mem:30.35M, Peak:30.35M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.07 | Mem:30.43M, Peak:30.43M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:85.53M (Peak 85.71M) | Time:00:00.07 | Mem:30.43M, Peak:30.43M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.07 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.07 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.07 | Mem:30.35M, Peak:30.44M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.07 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.07 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.07 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:85.54M (Peak 85.71M) | Time:00:00.07 | Mem:30.44M, Peak:30.44M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:144.26M (Peak 144.26M) | Time:00:00.52 | Remaining:00:10.33 | Mem:89.15M, Peak:89.15M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:168.99M (Peak 206.07M) | Time:00:15.49 | Mem:89.15M, Peak:89.15M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:168.99M (Peak 206.07M) | Time:00:15.49 | Mem:89.15M, Peak:89.15M | Scene, ViewLayer | Finished
+Saved: '/tmp/character-output/portrait.png'
+Time: 00:15.58 (Saving: 00:00.08)
+
+Log config does not exist. Creating empty template.
+Will rewrite log config /root/.config/blender/4.2/mpfb/config/log_levels.json
+[WARN ] services.locationservice ...............: User home directory does not exist /root/.config/blender/4.2/extensions/.user/user_default/mpfb
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] services.locationservice ...............: Creating relevant directory: /root/.config/blender/4.2/extensions/.user/user_default/mpfb
+[INFO ] services.locationservice ...............: Creating relevant directory: /root/.config/blender/4.2/extensions/.user/user_default/mpfb/data
+[INFO ] services.locationservice ...............: Creating relevant directory: /root/.config/blender/4.2/extensions/.user/user_default/mpfb/config
+[INFO ] services.locationservice ...............: Creating relevant directory: /root/.config/blender/4.2/extensions/.user/user_default/mpfb/cache
+[INFO ] services.locationservice ...............: Creating relevant directory: /root/.config/blender/4.2/extensions/.user/user_default/mpfb/logs
+[INFO ] mpfb.init ..............................: Build info FROM_SOURCE
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+EYE_LANDMARK L (0.03023216873407364, -0.11175574362277985, 1.564661979675293) -0.15508873760700226
+EYE_LANDMARK R (-0.03023216873407364, -0.11175574362277985, 1.564661979675293) -0.15508873760700226
+HEAD_BOUNDS (-0.08997822552919388, -0.15534073114395142, 1.4646838903427124) (0.08997822552919388, 0.04533933475613594, 1.6726020574569702) WIDTH 0.17995645105838776
+HUMANOIT_HAIR 78 5000 SCALE 1.0711693515380223 0.9556193614289874 0.9365683203344947
+Info: Saved "character.blend"
+Info: Saved "character.blend"
+CHARACTER_OK {"blender_version": "4.2.23 LTS", "mpfb2_version": "2.0.18", "mpfb2_commit": "30c159e4632ce72a6c0c6ec9650987cf432608cc", "hair_generator": "Humanoit Hair Studio authorHair", "humanoit_locks": 78, "humanoit_curves": 5000, "body_vertices": 19158, "body_shape_keys": 36, "loaded_targets": [{"name": "head-round", "value": 0.2}, {"name": "head-scale-horiz-incr", "value": 0.25}, {"name": "head-scale-vert-incr", "value": 0.1}, {"name": "chin-width-decr", "value": 0.2}, {"name": "chin-height-decr", "value": 0.12}, {"name": "l-eye-scale-incr", "value": 0.1}, {"name": "r-eye-scale-incr", "value": 0.1}, {"name": "nose-scale-horiz-decr", "value": 0.36}, {"name": "nose-scale-depth-decr", "value": 0.32}, {"name": "mouth-scale-horiz-decr", "value": 0.18}, {"name": "mouth-scale-vert-decr", "value": 0.12}, {"name": "measure-waist-circ-decr", "value": 0.2}, {"name": "measure-hips-circ-incr", "value": 0.1}, {"name": "upperlegs-height-incr", "value": 0.15}, {"name": "lowerlegs-height-incr", "value": 0.1}], "objects": 38, "mesh_objects": 29, "render": "render.png", "portrait": "portrait.png", "blend_file": "character.blend", "samples": 24, "resolution": 900, "eye_landmarks": {"L": [0.03023216873407364, -0.11175574362277985, 1.564661979675293], "R": [-0.03023216873407364, -0.11175574362277985, 1.564661979675293]}, "head_bounds": [[-0.08997822552919388, -0.15534073114395142, 1.4646838903427124], [0.08997822552919388, 0.04533933475613594, 1.6726020574569702]]}
+
+Blender quit
+could not get a list of mounted file-systems
