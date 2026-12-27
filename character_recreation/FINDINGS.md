@@ -20,6 +20,7 @@
 - **v2:** Reduced and embedded the eyes, darkened the hair, warmed the skin, smoothed the skirt pleats, and added a blue backdrop. Findings: vertical bangs still covered the face, lips were too prominent, and straps looked like cords.
 - **v3:** Added side-swept bangs, smaller lips, flat straps, and a shorter top. Findings: the face was readable, but some hair roots looked spike-like.
 - **v4:** Moved hair roots into the cap and adjusted the hairline. Findings: the full-body model and outfit are usable, while the fringe remains stylized and the facial likeness is approximate.
+- **v5:** Used Humanoit Hair Studio's no-pack `authorHair` path with an original 78-lock recipe and 5,000 sampled strands. The strand flow is smoother, but the cap is too visible, the strands are too sparse/stringy, and the fringe obscures too much of the face. The next iteration needs denser coverage, a shorter central fringe, and a better-blended hairline.
 
 ## Verification
 
