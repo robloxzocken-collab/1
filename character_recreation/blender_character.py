@@ -360,7 +360,7 @@ def create_humanoit_hair(data, head_minimum, head_maximum, root, hair, hair_dark
                     )
                 )
             )
-        base_width = 0.00062 * (0.82 + lock.get("widthMm", 20) / 55.0)
+        base_width = 0.00095 * (0.82 + lock.get("widthMm", 20) / 55.0)
         start = len(vertices)
         for station, point in enumerate(points):
             previous = points[max(0, station - 1)]
@@ -474,6 +474,18 @@ def main():
     hair = make_toon_material("Hair_reddish_brown", (0.20, 0.035, 0.025), emission_strength=0.03, size=0.55)
     hair_dark = make_toon_material("Hair_dark_roots", (0.11, 0.018, 0.014), emission_strength=0.02, size=0.60)
     hair_highlight = make_toon_material("Hair_copper_highlights", (0.38, 0.080, 0.045), emission_strength=0.06, size=0.45)
+    hair_nodes = hair.node_tree.nodes
+    hair_links = hair.node_tree.links
+    hair_noise = hair_nodes.new("ShaderNodeTexNoise")
+    hair_noise.inputs["Scale"].default_value = 180.0
+    hair_noise.inputs["Detail"].default_value = 2.0
+    hair_noise.inputs["Roughness"].default_value = 0.65
+    hair_bump = hair_nodes.new("ShaderNodeBump")
+    hair_bump.inputs["Strength"].default_value = 0.28
+    hair_bump.inputs["Distance"].default_value = 0.0015
+    hair_links.new(hair_noise.outputs["Fac"], hair_bump.inputs["Height"])
+    hair_toon = next(node for node in hair_nodes if node.type == "BSDF_TOON")
+    hair_links.new(hair_bump.outputs["Normal"], hair_toon.inputs["Normal"])
     eye_white = make_toon_material("Eye_soft_white", (0.90, 0.92, 1.0), emission_strength=0.10, size=0.80)
     iris_blue = make_emission_material("Iris_vivid_blue", (0.025, 0.12, 0.72), strength=0.40)
     iris_light = make_emission_material("Iris_cyan_ring", (0.08, 0.42, 0.95), strength=0.45)
@@ -532,11 +544,11 @@ def main():
         x = center.x * 1.15
         z = center.z + 0.004
         surface_y = data["surface_y"]
-        eye_width = max(0.020, head_width * 0.14)
-        eye_height = eye_width * 0.62
+        eye_width = max(0.018, head_width * 0.115)
+        eye_height = eye_width * 0.58
         create_face_disc(
             f"Eye_{side}_white",
-            (x, surface_y - 0.004, z),
+            (x, surface_y - 0.001, z),
             eye_width,
             eye_height,
             eye_white,
@@ -545,31 +557,31 @@ def main():
         )
         create_face_disc(
             f"Eye_{side}_iris_ring",
-            (x, surface_y - 0.006, z),
-            eye_width * 0.62,
-            eye_height * 0.85,
+            (x, surface_y - 0.002, z),
+            eye_width * 0.56,
+            eye_height * 0.82,
             iris_light,
             root=root,
         )
         create_face_disc(
             f"Eye_{side}_iris",
-            (x, surface_y - 0.008, z),
-            eye_width * 0.48,
-            eye_height * 0.70,
+            (x, surface_y - 0.003, z),
+            eye_width * 0.42,
+            eye_height * 0.68,
             iris_blue,
             root=root,
         )
         create_face_disc(
             f"Eye_{side}_pupil",
-            (x, surface_y - 0.010, z),
-            eye_width * 0.25,
-            eye_height * 0.52,
+            (x, surface_y - 0.004, z),
+            eye_width * 0.22,
+            eye_height * 0.50,
             pupil_black,
             root=root,
         )
         create_face_disc(
             f"Eye_{side}_highlight_large",
-            (x - eye_width * 0.20, surface_y - 0.012, z + eye_height * 0.32),
+            (x - eye_width * 0.20, surface_y - 0.005, z + eye_height * 0.32),
             eye_width * 0.14,
             eye_height * 0.16,
             eye_white,
@@ -578,7 +590,7 @@ def main():
         )
         create_face_disc(
             f"Eye_{side}_highlight_small",
-            (x + eye_width * 0.22, surface_y - 0.012, z - eye_height * 0.18),
+            (x + eye_width * 0.22, surface_y - 0.005, z - eye_height * 0.18),
             eye_width * 0.07,
             eye_height * 0.08,
             eye_white,
